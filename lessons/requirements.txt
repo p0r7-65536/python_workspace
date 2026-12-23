@@ -1,0 +1,8 @@
+# Packages needed by the lessons/ examples.
+# The repo-root requirements.txt is a Windows freeze from the original demos.
+pandas>=2.2
+matplotlib>=3.9
+pillow>=11.0
+scikit-learn>=1.5
+requests>=2.32
+pytest>=8.0
