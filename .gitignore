@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Lesson run artifacts
+lessons/output/
+lessons/.cache/
+
+# Local caches and logs from the original demos
+cache/
+*.log
