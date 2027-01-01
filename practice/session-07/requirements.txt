@@ -1,0 +1,2 @@
+# Session 7 HTTP practice only. Do not install the repo-root Windows freeze for this.
+requests>=2.32
