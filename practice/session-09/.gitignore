@@ -1,0 +1,6 @@
+# Generated SQLite files stay local. Do not commit the database.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+__pycache__/
