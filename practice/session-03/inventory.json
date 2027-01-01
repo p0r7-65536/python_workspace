@@ -1,0 +1,7 @@
+{
+  "title": "session-03 inventory",
+  "items": [
+    {"name": "notebook", "qty": 2},
+    {"name": "pencil", "qty": 5}
+  ]
+}
