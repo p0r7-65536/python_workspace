@@ -1,0 +1,3 @@
+Session 3 notes
+UTF-8 sample: café, 你好, and a dash —
+Read and write this file with encoding='utf-8'.
