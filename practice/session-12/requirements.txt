@@ -1,0 +1,2 @@
+# Session 12 tests only. The CLI itself uses the standard library.
+pytest>=8.0

@@ -1,0 +1,10 @@
+# Generated SQLite files, logs, and caches stay local.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+output/
+__pycache__/
+.pytest_cache/
+*.pyc
